@@ -1,0 +1,738 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Data Deletion Request | STAR NET BROADBAND</title>
+
+  <meta name="description" content="Submit a request to access, correct or delete your personal information held by STAR NET BROADBAND.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#071426">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #071426;
+      --card: #101f35;
+      --text: #f4f7ff;
+      --muted: #a9b6ca;
+      --blue: #38a5ff;
+      --cyan: #35e0e7;
+      --border: rgba(255,255,255,.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: white;
+    }
+
+    .navbar {
+      height: 76px;
+      padding: 0 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(7,20,38,.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(15px);
+    }
+
+    .logo {
+      color: white;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .back-link {
+      border: 1px solid var(--border);
+      padding: 9px 17px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 85px 20px 55px;
+      background: radial-gradient(
+        ellipse at top,
+        rgba(28,126,220,.22),
+        transparent 65%
+      );
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--cyan);
+      border: 1px solid rgba(53,224,231,.3);
+      background: rgba(53,224,231,.07);
+      padding: 7px 16px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #38a5ff, #35e0e7);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+      font-size: 15px;
+    }
+
+    .container {
+      width: min(100% - 36px, 760px);
+      margin: 0 auto 80px;
+    }
+
+    .notice {
+      background: rgba(53,224,231,.06);
+      border: 1px solid rgba(53,224,231,.2);
+      padding: 20px;
+      border-radius: 13px;
+      margin-bottom: 25px;
+    }
+
+    .notice h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .notice p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .form-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 35px;
+    }
+
+    .form-heading {
+      margin-bottom: 28px;
+    }
+
+    .form-heading h2 {
+      font-size: 23px;
+      margin-bottom: 7px;
+    }
+
+    .form-heading p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .form-group {
+      margin-bottom: 21px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 9px;
+    }
+
+    .required {
+      color: #ff7272;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 14px 15px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: #09172a;
+      color: white;
+      font-family: inherit;
+      font-size: 13px;
+      outline: none;
+      transition: .2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(53,224,231,.08);
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #718198;
+    }
+
+    select option {
+      background: #101f35;
+    }
+
+    textarea {
+      min-height: 115px;
+      resize: vertical;
+    }
+
+    .help {
+      display: block;
+      color: #8293ac;
+      font-size: 11px;
+      margin-top: 7px;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      margin: 24px 0;
+    }
+
+    .checkbox-group input {
+      width: 17px;
+      height: 17px;
+      margin-top: 4px;
+      accent-color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .checkbox-group label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      border: none;
+      border-radius: 9px;
+      color: #071426;
+      font-weight: 800;
+      font-size: 14px;
+      font-family: inherit;
+      background: linear-gradient(90deg, #38a5ff, #35e0e7);
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(53,224,231,.15);
+    }
+
+    .submit-btn:disabled {
+      opacity: .6;
+      cursor: wait;
+    }
+
+    .status {
+      display: none;
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 9px;
+      font-size: 13px;
+    }
+
+    .status.success {
+      display: block;
+      background: rgba(50,200,130,.1);
+      border: 1px solid rgba(50,200,130,.3);
+      color: #8cf0bd;
+    }
+
+    .status.error {
+      display: block;
+      background: rgba(255,80,80,.1);
+      border: 1px solid rgba(255,80,80,.3);
+      color: #ffaaaa;
+    }
+
+    .info-section {
+      margin-top: 30px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px;
+    }
+
+    .info-section h3 {
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .info-section p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    .info-section ul {
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .info-section li {
+      margin-bottom: 8px;
+    }
+
+    .support {
+      text-align: center;
+      margin-top: 30px;
+      padding: 25px;
+      border-radius: 15px;
+      background: linear-gradient(120deg,#103b65,#102a46);
+      border: 1px solid rgba(56,165,255,.25);
+    }
+
+    .support h3 {
+      margin-bottom: 8px;
+    }
+
+    .support p {
+      color: #c1d5ec;
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .whatsapp {
+      display: inline-block;
+      background: #20c879;
+      color: #052b19;
+      padding: 12px 23px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .whatsapp:hover {
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid var(--border);
+      padding: 35px 20px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    @media(max-width: 600px) {
+      .navbar {
+        padding: 0 17px;
+      }
+
+      .logo {
+        font-size: 17px;
+      }
+
+      .back-link {
+        font-size: 11px;
+        padding: 8px 12px;
+      }
+
+      .form-card {
+        padding: 23px 17px;
+      }
+
+      .hero {
+        padding: 65px 18px 45px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      STAR NET <span>BROADBAND</span>
+    </a>
+
+    <a href="index.html" class="back-link">
+      ← Back to Home
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="tag">YOUR DATA. YOUR RIGHTS.</div>
+
+    <h1>Data <span>Deletion Request</span></h1>
+
+    <p>
+      Your privacy matters to us. Submit a request to delete
+      your personal information associated with STAR NET
+      BROADBAND, subject to applicable legal requirements.
+    </p>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <div class="notice">
+      <h3>Important Information</h3>
+      <p>
+        Submitting this form does not automatically delete
+        your information or cancel your broadband connection.
+        Our team will verify your identity, review your request
+        and respond in accordance with applicable law.
+        Certain records may need to be retained where legally
+        required.
+      </p>
+    </div>
+
+    <!-- REQUEST FORM -->
+    <section class="form-card">
+
+      <div class="form-heading">
+        <h2>Submit Your Request</h2>
+        <p>
+          Please provide accurate information so we can
+          identify your account and process your request.
+        </p>
+      </div>
+
+      <form id="deletionForm">
+
+        <div class="form-group">
+          <label for="fullname">
+            Full Name <span class="required">*</span>
+          </label>
+
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+            maxlength="100"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="mobile">
+            Registered Mobile Number <span class="required">*</span>
+          </label>
+
+          <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            placeholder="Enter your 10-digit mobile number"
+            pattern="[6-9][0-9]{9}"
+            maxlength="10"
+            inputmode="numeric"
+            autocomplete="tel-national"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">
+            Registered Email Address
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            maxlength="254"
+            autocomplete="email"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="account">
+            Customer ID / Account Number
+          </label>
+
+          <input
+            type="text"
+            id="account"
+            name="account"
+            placeholder="Enter your customer ID (if available)"
+            maxlength="100"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="requestType">
+            Request Type <span class="required">*</span>
+          </label>
+
+          <select id="requestType" name="requestType" required>
+            <option value="">Select your request</option>
+            <option value="Delete personal information">
+              Delete Personal Information
+            </option>
+            <option value="Close account and request eligible deletion">
+              Close Account & Request Eligible Deletion
+            </option>
+            <option value="Correct personal information">
+              Correct Personal Information
+            </option>
+            <option value="Withdraw consent">
+              Withdraw Consent
+            </option>
+            <option value="Request information about stored data">
+              Request Information About Stored Data
+            </option>
+            <option value="Other privacy request">
+              Other Privacy Request
+            </option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="reason">
+            Reason for Request <span class="required">*</span>
+          </label>
+
+          <textarea
+            id="reason"
+            name="reason"
+            placeholder="Please explain your request..."
+            maxlength="2000"
+            required
+          ></textarea>
+
+          <span class="help">
+            Do not enter passwords, OTPs or banking details.
+          </span>
+        </div>
+
+        <div class="checkbox-group">
+          <input
+            type="checkbox"
+            id="confirmation"
+            required
+          >
+
+          <label for="confirmation">
+            I confirm that the information provided is accurate
+            and that I am the account holder or an authorized
+            representative. I understand that identity
+            verification may be required before my request
+            is processed.
+            <span class="required">*</span>
+          </label>
+        </div>
+
+        <div class="checkbox-group">
+          <input
+            type="checkbox"
+            id="understanding"
+            required
+          >
+
+          <label for="understanding">
+            I understand that certain information may be retained
+            where required by law or necessary for legitimate
+            legal obligations, and that submitting this request
+            does not automatically cancel my broadband service.
+            <span class="required">*</span>
+          </label>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn">
+          SUBMIT DATA REQUEST →
+        </button>
+
+        <div id="formStatus" class="status" role="status"
+          aria-live="polite"></div>
+
+      </form>
+    </section>
+
+    <!-- PROCESS INFORMATION -->
+    <section class="info-section">
+      <h3>How Does the Process Work?</h3>
+
+      <ul>
+        <li><b>Step 1:</b> Submit your data request using the form.</li>
+
+        <li><b>Step 2:</b> Our team reviews the details and may contact you for identity verification.</li>
+
+        <li><b>Step 3:</b> We assess the request under applicable privacy and data protection requirements.</li>
+
+        <li><b>Step 4:</b> Eligible requests are processed and you receive an update through the verified contact channel.</li>
+      </ul>
+    </section>
+
+    <section class="info-section">
+      <h3>Important Data Retention Information</h3>
+
+      <p>
+        Some information may need to be retained even after
+        receiving a deletion request, including:
+      </p>
+
+      <ul>
+        <li>Records required under applicable laws and regulations.</li>
+        <li>Billing, payment and financial records required to be retained.</li>
+        <li>Records necessary for resolving disputes or legal claims.</li>
+        <li>Information required for network security or regulatory compliance.</li>
+      </ul>
+
+      <p>
+        Any retention will be limited to what is permitted or
+        required under applicable law.
+      </p>
+    </section>
+
+    <!-- SUPPORT -->
+    <section class="support">
+      <h3>Need Help With Your Request?</h3>
+
+      <p>
+        Contact STAR NET BROADBAND customer support for
+        assistance with your data privacy request.
+      </p>
+
+      <!-- Replace with your official WhatsApp number -->
+      <a
+        class="whatsapp"
+        href="https://wa.me/91XXXXXXXXXX?text=Hello%20STAR%20NET%20BROADBAND%2C%20I%20need%20help%20with%20a%20data%20deletion%20request."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Contact on WhatsApp
+      </a>
+    </section>
+
+    <section class="info-section">
+      <h3>Related Policies</h3>
+
+      <p>
+        Please review our other website policies:
+      </p>
+
+      <p>
+        <a href="privacy-policy.html">Privacy Policy →</a>
+      </p>
+
+      <p>
+        <a href="terms-and-conditions.html">
+          Terms & Conditions →
+        </a>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms & Conditions</a>
+      <a href="data-deletion.html">Data Deletion</a>
+      <a href="index.html#contact">Contact Us</a>
+    </div>
+
+    <p>
+      © <span id="year"></span> STAR NET BROADBAND.
+      All Rights Reserved.
+    </p>
+
+    <p style="margin-top:8px">
+      Connecting You to a Better Digital Future.
+    </p>
+
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    /*
+      IMPORTANT:
+      This is a front-end form only.
+
+      Connect a secure backend/API before accepting real
+      customer deletion requests.
+
+      Do not collect customer information through an
+      unconfigured frontend-only form.
+    */
+
+    const form = document.getElementById("deletionForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const statusBox = document.getElementById("formStatus");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      statusBox.className = "status error";
+      statusBox.textContent =
+        "Your request has not been submitted. The secure request service is not configured yet. Please contact STAR NET BROADBAND support.";
+
+      statusBox.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    });
+  </script>
+
+</body>
+</html>
